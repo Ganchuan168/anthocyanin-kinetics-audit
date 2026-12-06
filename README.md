@@ -1,2 +1,8 @@
 # anthocyanin-kinetics-audit
-Condition-dependent matrix effects limit the transportability of pooled anthocyanin degradation rate constants: A single-auditor pilot audit of 20 studies and a minimum reporting standard for anthocyanin kinetics
+A full-text identifiability audit and a proposed minimum reporting standard for anthocyanin degradation kinetics
+
+Zenodo archive:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24890040.svg)](https://doi.org/10.5281/zenodo.24890040)
+
+Cite this work:
+> Authors. Many pairs, few studies: A full-text identifiability audit and a proposed minimum reporting standard for anthocyanin degradation kinetics. Zenodo. https://doi.org/10.5281/zenodo.24890040
